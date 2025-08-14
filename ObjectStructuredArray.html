@@ -1,0 +1,26 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Object Structured Array in JavaScript</h1>
+    <p id="demo">This is a demonstration of an object structured array in JavaScript.</p>
+    <script>
+    var students={
+        name:"codingal",
+        age:12,
+        grade:"8",
+        hobbies:"coding",
+        favorite_subject:"JavaScript"
+    };
+    var fruits = ["apple","banana","orange","grape","mango"];
+    document.getElementById("demo").innerHTML = "Students: " + JSON.stringify(students) + "<br>Fruits: " + JSON.stringify(fruits);
+    document.writeln("student name is " + students.name + " student hobbies are " + students.hobbies);
+    document.writeln("Fruits: " + fruits.join(", "));
+    document.writeln("The length of the fruits array is " + fruits.length);
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Call Stack in JavaScript</h1>
+    <p id="demo">This is a demonstration of the call stack in JavaScript.</p>
+    <script>
+        function add(a,b) {
+            return a + b;
+        }
+        function average() {
+            return add(5, 10) / 2;
+        }
+ let result= average(10,20)
+
+document.getElementById("demo").innerHTML = "The average is: " + result;
+    </script>
+</body>
+</html>

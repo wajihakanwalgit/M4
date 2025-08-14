@@ -1,0 +1,23 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>HTML DOM Manipulation</h1>
+    <h1 id="header">New Header</h1>
+    <p id="paragraph">This is a new paragraph.</p>
+    <h2 id="subheader">New Subheader</h2>
+    <p id="subparagraph">This is a new subparagraph.</p>
+    <p id="demo">This is a demonstration of HTML DOM manipulation using JavaScript.</p>
+    <script>
+        document.getElementById("demo").innerHTML = "The content has been changed!";
+        document.getElementById("header").innerHTML = "The header has been changed!";
+        document.getElementById("paragraph").innerHTML = "The paragraph has been changed!";
+        document.getElementById("subheader").innerHTML = "The subheader has been changed!";
+        document.getElementById("subparagraph").innerHTML = "The subparagraph has been changed!";
+        alert("The DOM has been manipulated successfully!");
+    </script>
+</body>
+</html>

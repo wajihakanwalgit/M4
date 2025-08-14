@@ -1,0 +1,20 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Methods in Arrays</h1>
+    <p id="demo">This is a demonstration of array methods in JavaScript.</p>
+    <script>
+        var fruits = ["Apple", "Banana", "Cherry"];
+        fruits.push("Orange");
+        fruits.join("*");
+
+    document.getElementById("demo").innerHTML = "Fruits: " + fruits.join(", ");
+    fruits.pop();
+    document.getElementById("demo").innerHTML = "Fruits after pop: " + fruits.join(", ");
+    </script>
+</body>
+</html>

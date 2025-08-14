@@ -1,0 +1,28 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>This is a test paragraph. function declaration
+         for more text  </p>
+         <p>click the button to search string for character "about" </p>
+         <button onclick="searchString()">Search</button>
+         <p id="result"></p>
+   <script>
+       function searchString() {
+           var paragraph = "this is a test paragraph about function declaration for more text";
+           var searchTerm = "about";
+           var pattern = new RegExp("graph"); 
+           var result = paragraph.test(pattern);
+           if (result) {
+                document.getElementById("result").innerHTML = `The string "${searchTerm}" was found in the paragraph.`;
+              } else {
+                document.getElementById("result").innerHTML = `The string "${searchTerm}" was not found in the paragraph.`;
+              }
+            }
+    
+   </script>
+</body>
+</html>

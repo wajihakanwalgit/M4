@@ -1,0 +1,24 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>multiplication using function</title>
+</head>
+<body>
+    <button onclick="multiply(5, 10)">Multiply 5 and 10</button>
+    <p id="result">The result will be displayed here.</p>
+   <button onclick="multiply(5)">Multiply 5 with default value</button>
+    <p id="defaultResult">The result with default value will be displayed here.</p>
+   <script>
+        function multiply(a, b) {
+            if (b === undefined) {
+                alert("the value of b is not provided, ");
+                b = 1; 
+            }
+            var result = a * b;
+        
+        document.getElementById("result").innerHTML = `The result of multiplying ${a} and ${b} is: ${result}`;  
+        }
+    </script>   
+</body>
+</html>

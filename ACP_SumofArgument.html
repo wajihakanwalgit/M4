@@ -1,0 +1,22 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Sum of Arguments in JavaScript</h1>
+    <p id="demo">This is a demonstration of summing arguments in JavaScript.</p>
+    <script>
+        function sumArguments() {
+            var total = 0;
+            for (var i = 0; i < arguments.length; i++) {
+                total += arguments[i];
+            }
+            return total;
+        }
+        var result = sumArguments(1, 2, 3, 4, 5);
+        document.getElementById("demo").innerHTML = "The sum of the arguments is: " + result;
+    </script>
+</body>
+</html>

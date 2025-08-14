@@ -1,0 +1,35 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>HTML DOM Structure</h1>
+    <h2>Elements</h2>
+    <p id="demo">This is a demonstration of HTML DOM structure.</p>
+    <ul id="elements">
+        <li>Document</li>
+        <li>Element</li>
+        <li>Attribute</li>
+    </ul>
+    <h2>Methods</h2>
+    <ul id="methods">
+        <li>getElementById</li>
+        <li>getElementsByClassName</li>
+        <li>getElementsByTagName</li>
+    </ul>
+    <h2>Properties</h2>
+    <ul>
+        <li>innerHTML</li>
+        <li>style</li>
+        <li>className</li>
+    </ul>
+    <script>
+        document.getElementById("demo").innerHTML = "This is a demonstration of HTML DOM structure.";
+        document.getElementById("elements").innerHTML += "<li>New Element</li>";
+        document.getElementById("methods").innerHTML += "<li>New Method</li>";
+        document.getElementById("properties").innerHTML += "<li>New Property</li>";
+    </script>
+</body>
+</html>

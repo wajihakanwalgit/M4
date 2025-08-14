@@ -1,0 +1,20 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>scope of variable</title>
+</head>
+<body>
+    <p>A function is a block of code designed to perform a particular task. It is executed when "something" invokes it (calls it). Functions are used to encapsulate code for reuse and organization.</p>
+<button onclick="myFunction()">Click me</button>    
+<p id="demo">The result will be displayed here.</p>
+<p id="scopeInfo">Scope of variable x will be displayed here.</p>
+    <script>
+        function myFunction() {
+            var x = 10; // Local variable
+            document.getElementById("demo").innerHTML = "The value of x is: " + x*x;
+        }
+        document.getElementById("scopeInfo").innerHTML = x;
+</script>
+</body>
+</html>

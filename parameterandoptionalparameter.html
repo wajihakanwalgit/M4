@@ -1,0 +1,21 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>parameters and optional parameters</h1>
+    <p id="demo"></p>
+    <script>
+        function myFunction(param1, param2 ){
+            if (param2 === undefined)
+            {
+                param2 = "default value";
+            }
+            document.getElementById("demo").innerHTML = `Parameter 1: ${param1}, Parameter 2: ${param2}`;
+        }
+    </script>
+    <button onclick="myFunction('Hello', 'World')">Press button to execute function</button>
+</body>
+</html>

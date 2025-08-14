@@ -1,0 +1,35 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .calculator { width: 260px; padding: 20px; border: 1px solid #ccc; border-radius: 8px; }
+        input[type="text"] { width: 100%; height: 40px; font-size: 1.2em; margin-bottom: 10px; text-align: right; }
+        .buttons { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+        button { height: 40px; font-size: 1.1em; }
+    </style>
+
+  
+</head>
+<body>
+     
+    <p id="add"></p>
+	<p id="sub"></p>
+	<p id="mul"></p>
+	<p id="div"></p>
+    <script>
+  	var num1 = 90;
+    var num2 = 30;
+    var addition = num1 + num2;
+    var subtracted = num1 - num2;
+    var multiplied = num1 * num2;
+    var divided = num1 / num2;
+    document.getElementById("add").innerHTML ="The added value is: " + add;
+    document.getElementById("sub").innerHTML ="The subtracted value is: " + sub;
+    document.getElementById("mul").innerHTML ="The multiplied value is: " + mul;
+    document.getElementById("div").innerHTML ="The divided value is: " + div;
+    </script>
+</body>
+</html>
